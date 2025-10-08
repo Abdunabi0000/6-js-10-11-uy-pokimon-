@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon</title>
+  <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+  <header>
+    <img src="https://raw.githubusercontent.com/PokeAPI/media/master/logo/pokeapi_256.png" alt="Pokémon logo" class="logo">
+  </header>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search your Pokémon">
+    <select id="sortingselect">
+      <option value="">sort</option>
+      <option value="a-z">A-Z</option>
+      <option value="z-a">Z-A</option>
+    </select>
+    <button id="searchBtn">Search</button>
+  </div>
+
+  <div class="pokemons"></div>
+
+  <!-- Favorite Pokémons panel -->
+  <aside class="favorites">
+    <div class="fav-header">
+      <h2>My Pokémons: <span id="favCount">0</span></h2>
+      <button id="closeFav">×</button>
+    </div>
+    <div id="favList"></div>
+  </aside>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
